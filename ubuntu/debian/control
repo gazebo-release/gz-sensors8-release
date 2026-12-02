@@ -351,6 +351,37 @@ Description: Gazebo Sensors classes and functions for robot apps - Lib lidar
  .
  Shared library for lidar sensor
 
+Package: libgz-sensors8-cpu-lidar-dev
+Architecture: any
+Section: libdevel
+Depends: libgz-cmake3-dev,
+         libgz-common5-events-dev,
+         libgz-math7-dev,
+         libgz-msgs10-dev,
+         libgz-transport13-core-dev,
+         libgz-sensors8-core-dev (= ${binary:Version}),
+         libsdformat14-dev,
+         libgz-sensors8-cpu-lidar (= ${binary:Version}),
+         ${misc:Depends}
+Multi-Arch: same
+Description: Gazebo Sensors classes and functions for robot apps - Dev files cpu-lidar
+ Gazebo Sensors is a component in the Gazebo framework, a set of libraries
+ designed to rapidly develop robot applications.
+ .
+ Development files for cpu-lidar sensor
+
+Package: libgz-sensors8-cpu-lidar
+Architecture: any
+Section: libs
+Pre-Depends: ${misc:Pre-Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Multi-Arch: same
+Description: Gazebo Sensors classes and functions for robot apps - Lib cpu-lidar
+ Gazebo Sensors is a component in the Gazebo framework, a set of libraries
+ designed to rapidly develop robot applications.
+ .
+ Shared library for cpu-lidar sensor
+
 Package: libgz-sensors8-gpu-lidar-dev
 Architecture: any
 Section: libdevel
@@ -629,6 +660,7 @@ Depends: libgz-sensors8-core-dev (= ${binary:Version}),
          libgz-sensors8-altimeter-dev (= ${binary:Version}),
          libgz-sensors8-boundingbox-camera-dev (= ${binary:Version}),
          libgz-sensors8-camera-dev (= ${binary:Version}),
+         libgz-sensors8-cpu-lidar-dev (= ${binary:Version}),
          libgz-sensors8-depth-camera-dev (= ${binary:Version}),
          libgz-sensors8-dvl-dev (= ${binary:Version}),
          libgz-sensors8-force-torque-dev (= ${binary:Version}),
