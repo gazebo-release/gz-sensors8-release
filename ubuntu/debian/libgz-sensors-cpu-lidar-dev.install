@@ -1,0 +1,5 @@
+usr/include/*/sensors*/*/sensors/cpu_lidar/*
+usr/include/*/sensors*/*/sensors/CpuLidar*.hh
+usr/lib/*/cmake/*-sensors[0-99]-cpu_lidar/*
+usr/lib/*/lib*-sensors[0-99]-cpu_lidar.so
+usr/lib/*/pkgconfig/*-sensors[0-99]-cpu_lidar.pc
